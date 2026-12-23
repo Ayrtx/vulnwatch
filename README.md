@@ -13,6 +13,9 @@ Designed to run from cron on a Raspberry Pi or any Linux box.
 - Hides fixes released before the latest Patch Tuesday, as cumulative updates supersede them.
 - Writes `www/index.html`: summary tiles, grouped cards, a latest-KB-per-version table and a filter box.
 
+<img width="884" height="957" alt="image" src="https://github.com/user-attachments/assets/20cd8c23-4673-4e56-b4b8-f5a259bd72cf" />
+
+
 ## How items are rated
 
 | Rating | Rule |
