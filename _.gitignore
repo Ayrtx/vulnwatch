@@ -1,0 +1,8 @@
+venv/
+www/
+state.db
+seen.db
+env
+*.log
+log
+__pycache__/
